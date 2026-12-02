@@ -139,3 +139,6 @@ Image: https://www.cowalbuilding.co.uk/wp-content/uploads/2019/06/quinntherm.jpg
 Product evidence: https://www.cowalbuilding.co.uk/product-range/insulation-products/
 
 Image: https://www.cowalbuilding.co.uk/wp-content/uploads/2019/06/pip-laging.jpg
+
+
+Brand palette checked 2 December 2026 against https://www.cowalbuilding.co.uk/. See BRAND-NOTES.md.
